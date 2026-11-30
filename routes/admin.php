@@ -388,6 +388,10 @@ Route::name('admin.')->group(function () {
             Route::get('adc-platform-fee/export', [\App\Http\Controllers\Admin\AdcPlatformFeeReportController::class, 'export'])->name('adc-platform-fee.export')->middleware('permission:users.view');
             Route::get('adc-platform-fee/invoice/{adc_id}/{month}', [\App\Http\Controllers\Admin\AdcPlatformFeeReportController::class, 'monthlyInvoice'])->name('adc-platform-fee.monthly-invoice')->middleware('permission:users.view');
             Route::get('adc-platform-fee/{id}/invoice', [\App\Http\Controllers\Admin\AdcPlatformFeeReportController::class, 'invoice'])->name('adc-platform-fee.invoice')->middleware('permission:users.view');
+
+            // ADC Wise Transactions Report (Dedicated Page)
+            Route::get('adc-transactions', [\App\Http\Controllers\Admin\AdcTransactionReportController::class, 'index'])->name('adc-transactions.index')->middleware('permission:users.view');
+            Route::get('adc-transactions/export', [\App\Http\Controllers\Admin\AdcTransactionReportController::class, 'export'])->name('adc-transactions.export')->middleware('permission:users.view');
         });
 
         // Seller Payments Dashboard
