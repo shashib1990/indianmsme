@@ -1246,6 +1246,15 @@
                             <span class="nav-text fw-semibold">Platform Deduction Fee for ADC</span>
                         </a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('admin.reports.adc-transactions.*') ? 'active' : '' }}"
+                            href="{{ route('admin.reports.adc-transactions.index') }}">
+                            <span class="nav-icon">
+                                <iconify-icon icon="solar:card-transfer-bold-duotone" class="text-primary"></iconify-icon>
+                            </span>
+                            <span class="nav-text fw-semibold">ADC Wise Transactions</span>
+                        </a>
+                    </li>
 
                     {{-- ========= DISCREPANCY DEBIT & CREDIT NOTES ========= --}}
                     <li class="menu-title mt-2">Discrepancy Claims & Notes</li>
@@ -1938,7 +1947,8 @@
                 { parent: 'System Settings', title: 'Homepage Banners', url: "{{ route('admin.banners.index') }}", icon: 'solar:slider-minimalistic-bold-duotone', keywords: 'banners hero slider homepage image' },
                 { parent: 'Reports', title: 'DDC Sales Report', url: "{{ route('admin.reports.ddc.index') }}", icon: 'solar:chart-2-bold-duotone', keywords: 'ddc sales report pos paid product wise orders export excel csv' },
                 { parent: 'Reports', title: 'ADC Sales Report', url: "{{ route('admin.reports.adc.index') }}", icon: 'solar:chart-2-bold-duotone', keywords: 'adc sales report orders paid product wise export excel csv' },
-                { parent: 'Reports', title: 'Platform Deduction Fee for ADC', url: "{{ route('admin.reports.adc-platform-fee.index') }}", icon: 'solar:wallet-money-bold-duotone', keywords: 'adc platform deduction fee daily charge wallet report export excel csv' }
+                { parent: 'Reports', title: 'Platform Deduction Fee for ADC', url: "{{ route('admin.reports.adc-platform-fee.index') }}", icon: 'solar:wallet-money-bold-duotone', keywords: 'adc platform deduction fee daily charge wallet report export excel csv' },
+                { parent: 'Reports', title: 'ADC Wise Transactions', url: "{{ route('admin.reports.adc-transactions.index') }}", icon: 'solar:card-transfer-bold-duotone', keywords: 'adc wise transactions wallet ledger daily fee 10 rs platform deduction' }
             ];
 
             // 2. Dynamically Scrape any active sidebar links
